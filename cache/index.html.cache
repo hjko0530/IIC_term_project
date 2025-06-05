@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Content-Length: 349
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index Page</title>
+</head>
+<body>
+    <h1>Han Jun Ko b11901071</h1>
+    <p>Click the link below to access helloworld.html:</p>
+    <a href="./helloworld.html">Go to Hello World</a>
+</body>
+</html>
